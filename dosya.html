@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="tr">
+<head><script>window.__V0_SANDBOX_ID__="sb-2cir6g4sa760";window.__V0_CHAT_ID__="vl3XsBXsKYo";(function vF(){try{if(!/\bFirefox\//.test(navigator.userAgent)||"u"<typeof PerformanceNavigationTiming)return;let a=Object.getOwnPropertyDescriptor(PerformanceResourceTiming.prototype,"transferSize");if(!a||!a.get)return;let b=a.get;Object.defineProperty(PerformanceNavigationTiming.prototype,"transferSize",{configurable:!0,get(){let a=b.call(this);if(0!==a||"back_forward"===this.type)return a;let c=window.next,d=c&&"string"==typeof c.version?c.version:"",e=/^16\.2\.(\d+)/.exec(d);return e&&Number(e[1])>=7?1:a}})}catch{}})();window.__V0_SOURCE_MAP_FRAME_ROOT__="file:///vercel/share/v0-project/.next/dev/static";;(function vE(a){let b=Symbol.for("__next_dev_bridge_runtime_observer__"),c=window[b],d=a||{},e=d.messageType||"next-dev-bridge:runtime",f=d.readyMessageType||"next-dev-bridge:runtime-ready",g=d.resetMessageType||"next-dev-bridge:runtime-reset",h=d.targetOrigin||"*",i=!1!==d.isAppDirectory,j="string"==typeof d.sourceMapEndpoint&&d.sourceMapEndpoint?d.sourceMapEndpoint:"",k="string"==typeof d.sourceMapFrameRoot&&d.sourceMapFrameRoot?d.sourceMapFrameRoot.replace(/\/+$/,""):"";if(c)return void o(f,{existing:!0,href:window.location.href,windowId:c.windowId});let l=1,m=`${Date.now()}-${Math.random().toString(36).slice(2)}`,n={errors:[]};function o(a,b){window.parent!==window&&window.parent.postMessage({type:a,...b},h)}async function p(a){let b={...a,id:l++,isFatal:!1,severity:"recoverable",at:new Date().toISOString()};n.errors=[...n.errors,b],o(e,{event:{type:"runtime:error",error:b,errors:n.errors},state:n,href:window.location.href,windowId:m}),j&&(async function(a){var b,c;let d=(b=String(a.stack).split("\n").map(H).filter(Boolean),c=a.filename,b.map(a=>({...a,file:function(a,b){var c,d;if("string"!=typeof a||0===a.length)return;let e=D(a);if(e)return y(e);if(c=a,/^[a-zA-Z][a-zA-Z\d+.-]*:/.test(c))return a;if(b&&F(b)===F(a)){let a=D(b);return a?y(a):b}let f=a.startsWith("_next/")?`/${a}`:a;return f.startsWith("/_next/")?y(f):!(d=f).includes("/")&&d.endsWith(".js")&&(d.startsWith("_")||d.includes("._.")||d.startsWith("node_modules_")||d.startsWith("turbopack-"))?y(`/_next/static/chunks/${f}`):a}(a.file,c)})));return{message:a.message,stack:a.stack,frames:d,mappedFrames:d.length>0?await async function(a){let b=function(a){let b=[],c=new Set;for(let d of(x(b,c,a),[z,A,B])){let e=function(a,b){let c=!1,d=a.map(a=>{if("string"!=typeof a.file)return a;let d=b(a.file);return d&&d!==a.file?(c=!0,{...a,file:d}):a});return c?d:null}(a,d);e&&x(b,c,e)}return b}(a),c=null;for(let d of b){let b=await async function(a){try{let b=function(a){try{return new URL(a,window.location.href).origin!==window.location.origin}catch{return!1}}(j),c={body:JSON.stringify({frames:a,isServer:!1,isEdgeServer:!1,isAppDirectory:i,sourceOrigin:window.location.origin}),cache:"no-store",credentials:b?"omit":"same-origin",method:"POST",mode:b?"cors":"same-origin"};b||(c.headers={"content-type":"application/json"});let d=await fetch(j,{...c});if(!d.ok||204===d.status){let b=await d.text().catch(()=>"");return{mappedFrames:w(a,b||"No original stack frame response from Next dev server."),shouldTryNextVariant:!1}}let e=await d.json();if(!Array.isArray(e))return{mappedFrames:w(a,"Invalid original stack frame response from Next dev server."),shouldTryNextVariant:!1};return{mappedFrames:v(a,e),shouldTryNextVariant:!0}}catch(b){return{mappedFrames:w(a,b instanceof Error?b.message:String(b)),shouldTryNextVariant:!1}}}(d);if(function(a){for(let d of a){var b,c;let a=G(b=d)&&"fulfilled"===b.status&&G(b.value)&&G(b.value.originalStackFrame)?b.value.originalStackFrame:null;if(!a||!0===a.ignored)continue;let e="string"!=typeof(c=a.file)?"":c.trim();if(!(!e||function(a){let b=E(a);return/\/(?:_next\/static|\.next\/dev\/static)\/chunks\//.test(b)||b.includes("/next/dist/compiled/")}(e)))return!0}return!1}(b.mappedFrames))return v(a,b.mappedFrames);if(c=b.mappedFrames,!b.shouldTryNextVariant)break}return c??w(a,"No stack frames to map.")}(d):[]}})(b).then(a=>{n.errors.some(a=>a.id===b.id)&&(b.mapped=a,n.errors=n.errors.map(a=>a.id===b.id?b:a),o(e,{event:{type:"runtime:error",error:b,errors:n.errors},state:n,href:window.location.href,windowId:m}))}).catch(()=>{})}function q(){0!==n.errors.length&&(n.errors=[],o(e,{event:{type:"runtime:cleared",errors:[]},state:n,href:window.location.href,windowId:m}))}function r(a){var b,c,d,e,f;let g,h,i,j;p((g=u((b=a).error,b.message||"Uncaught error"),h=b.filename||void 0,i=I(b.lineno),j=I(b.colno),{source:"error",name:g.name,message:g.message,stack:g.stack||(c=g.message,d=h,e=i,f=j,d&&e&&f?`${c}
+    at <anonymous> (${d}:${e}:${f})`:""),filename:h,line:i,column:j}))}function s(a){let b;p({source:"unhandledrejection",name:(b=u(a.reason,"Unhandled promise rejection")).name,message:b.message,stack:b.stack})}function t(a){let b=a.data;b&&"object"==typeof b&&b.type===g&&q()}function u(a,b){return a instanceof Error?{name:a.name||"Error",message:a.message||b,stack:a.stack||""}:a&&"object"==typeof a?{name:"string"==typeof a.name?a.name:"Error",message:"string"==typeof a.message?a.message:function(a){try{return JSON.stringify(a)}catch{return""}}(a)||b,stack:"string"==typeof a.stack?a.stack:""}:{name:"Error",message:"string"==typeof a?a:null==a?b:String(a),stack:""}}function v(a,b){return a.map((a,c)=>b[c]||{status:"rejected",reason:"No original stack frame response for frame."})}function w(a,b){return a.map(()=>({status:"rejected",reason:b}))}function x(a,b,c){let d=JSON.stringify(c.map(a=>a.file));b.has(d)||(b.add(d),a.push(c))}function y(a){return k?`${k}/${a.replace(/^\/_next\/static\/?/,"")}`:a}function z(a){let b=C(a);return b?`.next/dev/static/${b.replace(/^\/_next\/static\/?/,"")}`:null}function A(a){let b=C(a);return b?b.replace(/^\/+/,""):null}function B(a){let b=C(a);if(!b)return null;try{return new URL(b,window.location.origin).href}catch{return null}}function C(a){var b,c;let d,e=E(a);if(e.startsWith("/_next/static/"))return e;let f=(c="/.next/dev/static/",-1===(d=(b=e).indexOf(c))?"":b.slice(d+c.length));return f?`/_next/static/${f}`:""}function D(a){if(a.startsWith("/_next/"))return a;if(a.startsWith("_next/"))return`/${a}`;try{let b=new URL(a);return b.pathname.startsWith("/_next/")?b.pathname:""}catch{return""}}function E(a){try{return new URL(a).pathname}catch{}return a.startsWith("/")?a:`/${a}`}function F(a){return a.split("?")[0].split(/[\\/]/).pop()||a}function G(a){return"object"==typeof a&&null!==a}function H(a){let b=a.trim();if(!b.startsWith("at "))return null;let c=b.slice(3),d="<anonymous>",e=c,f=c.indexOf("("),g=c.endsWith(")")?c.length-1:-1;-1!==f&&-1!==g&&g>f&&(d=c.slice(0,f).trim()||"<anonymous>",e=c.slice(f+1,g));let h=/^(.*):(\d+):(\d+)$/.exec(e);return h?{file:h[1],methodName:d,arguments:[],line1:Number(h[2]),column1:Number(h[3])}:null}function I(a){return"number"==typeof a&&Number.isFinite(a)&&a>0?a:void 0}window.addEventListener("error",r),window.addEventListener("unhandledrejection",s),window.addEventListener("message",t),window[b]={windowId:m,getSnapshot:()=>({errors:n.errors.slice()}),reset:q,stop:function(){window.removeEventListener("error",r),window.removeEventListener("unhandledrejection",s),window.removeEventListener("message",t),delete window[b]}},o(f,{existing:!1,href:window.location.href,windowId:m})})({"messageType":"next-dev-bridge:event","sourceMapEndpoint":"/_v0/next-dev-bridge-stack-frames","sourceMapFrameRoot":"file:///vercel/share/v0-project/.next/dev/static"});</script><script async src="/v0-runtime-dist.js"></script><style>nextjs-portal{display: none !important}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FURIA Clan | CS 1.6 Sunucuları</title>
+<meta name="description" content="FURIA Clan Counter-Strike 1.6 sunucuları: Zombie ve Pro Public. IP adresleri, bağlanma rehberi ve Hunter config dosyaları.">
+<meta name="theme-color" content="#0f0f0e">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0f0f0e;
+    --panel: #171716;
+    --line: #2a2926;
+    --text: #e9e6df;
+    --muted: #96928a;
+    --accent: #e0a526;
+    --mono: ui-monospace, "Cascadia Mono", Consolas, "Liberation Mono", monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 400 17px/1.6 "Barlow", system-ui, sans-serif;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+
+  header.top {
+    border-bottom: 1px solid var(--line);
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(15,15,14,.94);
+  }
+  header.top .wrap {
+    display: flex; align-items: center; justify-content: space-between;
+    height: 60px; gap: 16px;
+  }
+  .brand {
+    font: 700 24px/1 "Barlow Condensed", sans-serif;
+    letter-spacing: .06em; text-decoration: none;
+  }
+  .brand span { color: var(--accent); }
+  nav ul { display: flex; gap: 22px; list-style: none; margin: 0; padding: 0; }
+  nav a { text-decoration: none; color: var(--muted); font-weight: 500; font-size: 15px; }
+  nav a:hover { color: var(--text); }
+
+  h1, h2, h3 { font-family: "Barlow Condensed", sans-serif; font-weight: 700; margin: 0; line-height: 1.05; }
+  h1 { font-size: clamp(54px, 11vw, 112px); letter-spacing: .01em; }
+  h2 { font-size: 38px; margin-bottom: 8px; }
+  h3 { font-size: 26px; }
+
+  .hero { padding: 72px 0 64px; border-bottom: 1px solid var(--line); }
+  .tag { color: var(--accent); font-weight: 600; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 14px; }
+  .hero p.lead { color: var(--muted); max-width: 560px; margin: 18px 0 30px; font-size: 19px; }
+  .row { display: flex; flex-wrap: wrap; gap: 12px; }
+
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 11px 18px; border: 1px solid var(--line); border-radius: 4px;
+    background: var(--panel); color: var(--text);
+    font: 600 15px/1 "Barlow", sans-serif; text-decoration: none; cursor: pointer;
+  }
+  .btn:hover { border-color: #4a4843; }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #17130a; }
+  .btn.primary:hover { background: #ecb53c; }
+  .btn:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  section.block { padding: 64px 0; border-bottom: 1px solid var(--line); }
+  .sub { color: var(--muted); margin: 0 0 32px; max-width: 620px; }
+
+  .servers { display: flex; flex-wrap: wrap; gap: 20px; }
+  .server {
+    flex: 1 1 380px; background: var(--panel); border: 1px solid var(--line);
+    border-radius: 6px; padding: 26px; display: flex; flex-direction: column; gap: 14px;
+  }
+  .server .kind { font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  .server p { margin: 0; color: var(--muted); }
+  .ip {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    background: var(--bg); border: 1px solid var(--line); border-radius: 4px;
+    padding: 8px 8px 8px 14px; margin-top: auto;
+  }
+  .ip code { font-family: var(--mono); font-size: 16px; color: var(--text); }
+  .ip code b { color: var(--accent); font-weight: 400; }
+  .small { padding: 8px 12px; font-size: 14px; }
+  .server .link { color: var(--accent); font-weight: 600; text-decoration: none; }
+  .server .link:hover { text-decoration: underline; }
+
+  ol.steps { list-style: none; counter-reset: s; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 18px; }
+  ol.steps > li { counter-increment: s; display: flex; gap: 18px; }
+  ol.steps > li::before {
+    content: counter(s); flex: 0 0 34px; height: 34px; border-radius: 50%;
+    border: 1px solid var(--line); display: flex; align-items: center; justify-content: center;
+    font: 700 17px/1 "Barlow Condensed", sans-serif; color: var(--accent);
+  }
+  ol.steps strong { display: block; margin-bottom: 2px; }
+  ol.steps p { margin: 0; color: var(--muted); }
+  kbd, .inline {
+    font-family: var(--mono); font-size: 14px; background: var(--panel);
+    border: 1px solid var(--line); border-radius: 3px; padding: 1px 6px; color: var(--text);
+  }
+
+  .cfg { margin-top: 36px; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+  .cfg + .cfg { margin-top: 16px; }
+  .cfg-head {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    padding: 12px 14px 12px 18px; background: var(--panel); border-bottom: 1px solid var(--line);
+  }
+  .cfg-head .name { font-family: var(--mono); font-size: 15px; }
+  .cfg-head .note { color: var(--muted); font-size: 14px; margin-left: 10px; }
+  pre {
+    margin: 0; padding: 16px 18px; max-height: 300px; overflow: auto;
+    font: 13.5px/1.55 var(--mono); color: #cfcbc2; background: #0b0b0a;
+  }
+
+  .keys { display: flex; flex-wrap: wrap; gap: 10px 28px; margin: 28px 0 0; padding: 0; list-style: none; color: var(--muted); font-size: 15px; }
+
+  .warn { margin-top: 28px; padding: 14px 18px; border-left: 3px solid var(--accent); background: var(--panel); color: var(--muted); font-size: 15px; }
+  .warn strong { color: var(--text); }
+
+  .socials { display: flex; flex-wrap: wrap; gap: 20px; }
+  .social {
+    flex: 1 1 300px; display: flex; flex-direction: column; gap: 6px; text-decoration: none;
+    padding: 24px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel);
+  }
+  .social:hover { border-color: #4a4843; }
+  .social .url { color: var(--accent); font-family: var(--mono); font-size: 15px; }
+  .social span:last-child { color: var(--muted); font-size: 15px; }
+
+  footer { padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+
+  .toast {
+    position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%) translateY(20px);
+    background: var(--text); color: var(--bg); padding: 10px 16px; border-radius: 4px;
+    font-weight: 600; font-size: 14px; opacity: 0; pointer-events: none; transition: .2s;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  @media (max-width: 640px) {
+    nav { display: none; }
+    .hero { padding: 48px 0; }
+    section.block { padding: 48px 0; }
+    .cfg-head .note { display: block; margin: 2px 0 0; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="#" class="brand">FURIA<span>.</span></a>
+    <nav aria-label="Ana menü">
+      <ul>
+        <li><a href="#sunucular">Sunucular</a></li>
+        <li><a href="#baglan">Bağlan</a></li>
+        <li><a href="#config">Config</a></li>
+        <li><a href="#iletisim">Discord</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="tag">Counter-Strike 1.6</p>
+      <h1>FURIA Clan</h1>
+      <p class="lead">Zombie ve Pro Public olmak üzere iki sunucumuz 7/24 açık. IP'yi kopyala, konsola yaz, oyuna gir.</p>
+      <div class="row">
+        <a class="btn primary" href="#sunucular">Sunuculara bak</a>
+        <a class="btn" href="https://discord.gg/furiaclancs" target="_blank" rel="noopener">Discord'a katıl</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="sunucular">
+    <div class="wrap">
+      <h2>Sunucular</h2>
+      <p class="sub">Hangi modu seviyorsan oraya gel. İkisinde de aynı ekip, aynı kurallar.</p>
+
+      <div class="servers">
+        <article class="server">
+          <span class="kind">Zombie Mod</span>
+          <h3>FURIA Zombie</h3>
+          <p>İnsanlar hayatta kalmaya çalışır, zombiler avlar. Kısa raundlar, bol aksiyon. Sunucunun kendi sitesi de var.</p>
+          <a class="link" href="https://furiazm.com" target="_blank" rel="noopener">furiazm.com &rarr;</a>
+          <div class="ip">
+            <code><b>connect</b> 95.173.173.155</code>
+            <button class="btn small" type="button" data-copy="connect 95.173.173.155">Kopyala</button>
+          </div>
+        </article>
+
+        <article class="server">
+          <span class="kind">Pro Public</span>
+          <h3>FURIA Public</h3>
+          <p>Klasik haritalar, düzgün oyuncular. Aim'ine güveniyorsan doğru yerdesin.</p>
+          <div class="ip">
+            <code><b>connect</b> 95.173.173.51</code>
+            <button class="btn small" type="button" data-copy="connect 95.173.173.51">Kopyala</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="baglan">
+    <div class="wrap">
+      <h2>Sunucuya nasıl girilir?</h2>
+      <p class="sub">Sunucu listesinde aramana gerek yok, konsoldan direkt bağlanabilirsin.</p>
+      <ol class="steps">
+        <li><div><strong>Oyunu aç</strong><p>Counter-Strike 1.6'yı başlat, ana menüde bekle.</p></div></li>
+        <li><div><strong>Konsolu aç</strong><p>Klavyede <kbd>~</kbd> tuşuna bas (ESC'nin altındaki tuş, Türkçe klavyede <kbd>"</kbd> tuşu).</p></div></li>
+        <li><div><strong>Bağlan komutunu yaz</strong><p>Zombie için <span class="inline">connect 95.173.173.155</span>, Pro Public için <span class="inline">connect 95.173.173.51</span> yazıp <kbd>Enter</kbd>'a bas.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="config">
+    <div class="wrap">
+      <h2>Hunter config</h2>
+      <p class="sub">Benim oyunda kullandığım ayarlar. Üç dosyadan oluşuyor, üçünü de aynı klasöre atman lazım.</p>
+
+      <ol class="steps">
+        <li><div><strong>Oyun klasörünü bul</strong><p>Masaüstündeki Counter-Strike 1.6 kısayoluna sağ tıkla, <b>Dosya konumunu aç</b>'a bas.</p></div></li>
+        <li><div><strong>cstrike klasörüne gir</strong><p>Açılan klasörde <span class="inline">cstrike</span> klasörünü bulup içine gir.</p></div></li>
+        <li><div><strong>Dosyaları at</strong><p>Aşağıdan <span class="inline">hunter.cfg</span>, <span class="inline">bgs1.cfg</span> ve <span class="inline">bgs2.cfg</span> dosyalarını indirip cstrike klasörüne at.</p></div></li>
+        <li><div><strong>Oyunda çalıştır</strong><p>Oyuna gir, konsolu aç ve <span class="inline">exec hunter.cfg</span> yazıp <kbd>Enter</kbd>'a bas.</p></div></li>
+      </ol>
+
+      <div class="warn">
+        <strong>İndiremiyorsan:</strong> cstrike klasöründe boş yere sağ tık &rarr; Yeni &rarr; Metin Belgesi oluştur. Aşağıdaki kodu kopyalayıp içine yapıştır, kaydet ve dosyanın adını <span class="inline">hunter.cfg</span> yap. Sonunda <span class="inline">.txt</span> kalmamasına dikkat et; görünmüyorsa klasörde Görünüm &rarr; Dosya adı uzantıları'nı aç.
+      </div>
+
+      <div class="cfg">
+        <div class="cfg-head">
+          <div><span class="name">hunter.cfg</span><span class="note">Ana ayarlar</span></div>
+          <div class="row">
+            <button class="btn small" type="button" data-copy-target="cfg-hunter">Kodu kopyala</button>
+            <a class="btn small primary" href="/cfg/hunter.cfg" download>İndir</a>
+          </div>
+        </div>
+        <pre id="cfg-hunter">unbindall
+bind "TAB" "+showscores"
+bind "ENTER" "+attack"
+bind "ESCAPE" "cancelselect"
+bind "SPACE" "+jump"
+bind "'" "+moveup"
+bind "+" "sizeup"
+bind "," "buyammo1"
+bind "-" "sizedown"
+bind "." "buyammo2"
+bind "/" "+movedown"
+bind "0" "slot10"
+bind "1" "slot1"
+bind "2" "slot2"
+bind "3" "slot3"
+bind "4" "slot4"
+bind "5" "slot5"
+bind "6" "slot6"
+bind "7" "slot7"
+bind "8" "slot8"
+bind "9" "slot9"
+bind ";" "+mlook"
+bind "=" "sizeup"
+bind "[" "invprev"
+bind "]" "invnext"
+bind "`" "toggleconsole"
+bind "a" "+moveleft"
+bind "b" "buy"
+bind "c" "hud_draw 1;cl_min_t 8"
+bind "d" "+moveright"
+bind "e" "+use"
+bind "f" "+setlaser"
+bind "g" "drop"
+bind "h" "+commandmenu"
+bind "i" "showbriefing"
+bind "k" "+voicerecord"
+bind "l" "kill"
+bind "m" "chooseteam"
+bind "n" "say /jbmenu"
+bind "o" "exec bgs1.cfg"
+bind "p" "exec bgs2.cfg"
+bind "q" "lastinv"
+bind "r" "+reload"
+bind "s" "+back"
+bind "t" "+dellaser"
+bind "u" "messagemode2"
+bind "v" "stopsound"
+bind "w" "+forward"
+bind "x" "hud_draw 0;cl_min_t 11"
+bind "y" "messagemode"
+bind "z" "say /redbull"
+bind "~" "toggleconsole"
+bind "UPARROW" "+forward"
+bind "DOWNARROW" "+back"
+bind "LEFTARROW" "+left"
+bind "RIGHTARROW" "+right"
+bind "ALT" "+strafe"
+bind "CTRL" "+duck"
+bind "SHIFT" "+speed"
+bind "F1" "autobuy"
+bind "F2" "rebuy"
+bind "F5" "snapshot"
+bind "F10" "quit prompt"
+bind "INS" "+klook"
+bind "PGDN" "+lookdown"
+bind "PGUP" "+lookup"
+bind "END" "force_centerview"
+bind "MWHEELDOWN" "+jump"
+bind "MWHEELUP" "+duck"
+bind "MOUSE1" "+attack"
+bind "MOUSE2" "+attack2"
+bind "MOUSE4" "aaaa"
+bind "MOUSE5" "aaaa"
+bind "PAUSE" "pause"
+_cl_autowepswitch "1"
+_snd_mixahead "0.1"
+ati_npatch "1.0"
+bgmvolume "1.000000"
+bottomcolor "6"
+brightness "3"
+cl_allowdownload "1"
+cl_allowupload "1"
+cl_backspeed "9999"
+cl_bob "0"
+cl_cmdbackup "2"
+cl_cmdrate "105"
+cl_corpsestay "0.000000"
+cl_crosshair_color "50 250 50"
+cl_crosshair_size "small"
+cl_crosshair_translucent "0"
+cl_dlmax "128"
+cl_download_ingame "1"
+cl_dynamiccrosshair "0"
+cl_filterstuffcmd "1"
+cl_forwardspeed "9999"
+cl_himodels "0"
+cl_idealpitchscale "0.8"
+cl_lc "1"
+cl_logocolor "#Valve_Orange"
+cl_logofile "lambda"
+cl_lw "1"
+cl_min_ct "1"
+cl_min_t "1"
+cl_minmodels "1"
+cl_mousegrab "1"
+cl_radartype "0"
+cl_righthand "1"
+cl_shadows "1"
+cl_showfps "0"
+cl_sidespeed "9999"
+cl_smoothtime "0.1"
+cl_timeout "999999"
+cl_updaterate "102"
+cl_vsmoothing "0"
+cl_weather "0"
+con_color "250 250 250"
+con_mono "0"
+console "1.000000"
+sys_ticrate "10000"
+v_dark "0"
+crosshair "1"
+default_fov "90"
+ex_interp "0.008"
+fastsprites "0"
+fps_max "999"
+fps_override "1"
+gamma "3"
+gl_ansio "0"
+gl_dither "1"
+gl_flipmatrix "0"
+gl_fog "1"
+gl_keeptjunctions "1"
+gl_lightholes "1"
+gl_max_size "256"
+gl_monolights "0"
+gl_overbright "0"
+gl_picmip "0"
+gl_polyoffset "4"
+gl_round_down "3"
+gl_spriteblend "1"
+gl_texturemode "GL_LINEAR_MIPMAP_NEAREST"
+gl_vsync "0"
+gl_wateramp "0"
+graphheight "64.0"
+hisound "1"
+hpk_maxsize "4"
+hud_capturemouse "1"
+hud_centerid "0"
+hud_deathnotice_time "6"
+hud_draw "1"
+hud_fastswitch "1"
+hud_saytext_internal "1"
+hud_takesshots "0"
+joystick "0"
+lookspring "0.000000"
+lookstrafe "0.000000"
+m_customaccel "0"
+m_customaccel_exponent "1"
+m_customaccel_max "0"
+m_customaccel_scale "0.04"
+m_filter "1"
+m_forward "1"
+m_mousethread_sleep "0"
+m_pitch "0.022"
+m_rawinput "1"
+m_side "0.8"
+m_yaw "0.031"
+max_shells "0.000000"
+max_smokepuffs "0.000000"
+model "gordon"
+MP3FadeTime "2.0"
+MP3Volume "0.260000"
+mp_decals "0.000000"
+name "yt Hunter_Professional"
+net_graph "0"
+net_graphpos "1"
+net_scale "5"
+r_detailtextures "0"
+rate "100000"
+room_off "0"
+scoreboard_shortheaders "0"
+scoreboard_showavatars "1"
+scoreboard_showhealth "1"
+scoreboard_showmoney "1"
+sensitivity "7"
+skin "3c09ad0a10"
+sp_decals "4096"
+gl_zmax "9999"
+spec_autodirector_internal "1"
+spec_drawcone_internal "1"
+spec_drawnames_internal "1"
+spec_drawstatus_internal "1"
+spec_mode_internal "2"
+spec_pip "0"
+suitvolume "0.250000"
+sv_aim "1"
+sv_voiceenable "1"
+team ""
+topcolor "30"
+viewsize "110"
+violence_ablood "1"
+violence_agibs "1"
+violence_hblood "1"
+violence_hgibs "1"
+voice_enable "1"
+voice_forcemicrecord "1"
+voice_modenable "1"
+voice_scale "3"
+volume "0.07"
+r_mmx "1"
+r_dynamic "0"
+zoom_sensitivity_ratio "1.2"
+setinfo "_vgui_menus" "1"
+setinfo "_ah" "1"
++mlook</pre>
+      </div>
+
+      <div class="cfg">
+        <div class="cfg-head">
+          <div><span class="name">bgs1.cfg</span><span class="note">O tuşu: bhop zıplama</span></div>
+          <div class="row">
+            <button class="btn small" type="button" data-copy-target="cfg-bgs1">Kodu kopyala</button>
+            <a class="btn small primary" href="/cfg/bgs1.cfg" download>İndir</a>
+          </div>
+        </div>
+        <pre id="cfg-bgs1">bind "SPACE" "-jump;wait;+jump"</pre>
+      </div>
+
+      <div class="cfg">
+        <div class="cfg-head">
+          <div><span class="name">bgs2.cfg</span><span class="note">P tuşu: normal zıplama</span></div>
+          <div class="row">
+            <button class="btn small" type="button" data-copy-target="cfg-bgs2">Kodu kopyala</button>
+            <a class="btn small primary" href="/cfg/bgs2.cfg" download>İndir</a>
+          </div>
+        </div>
+        <pre id="cfg-bgs2">-jump
+bind "SPACE" "+jump"</pre>
+      </div>
+
+      <ul class="keys">
+        <li><kbd>O</kbd> bhop açık</li>
+        <li><kbd>P</kbd> normal zıplama</li>
+        <li><kbd>C</kbd> / <kbd>X</kbd> HUD aç / kapat</li>
+        <li><kbd>V</kbd> sesleri durdur</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="iletisim">
+    <div class="wrap">
+      <h2>Bizi takip et</h2>
+      <p class="sub">Duyurular, etkinlikler ve clan alımları Discord'da. Oyun videoları YouTube'da.</p>
+      <div class="socials">
+        <a class="social" href="https://discord.gg/furiaclancs" target="_blank" rel="noopener">
+          <h3>Discord</h3>
+          <span class="url">discord.gg/furiaclancs</span>
+          <span>Sunucuya katıl, ekiple tanış.</span>
+        </a>
+        <a class="social" href="https://www.youtube.com/@Hunter_Professional" target="_blank" rel="noopener">
+          <h3>YouTube</h3>
+          <span class="url">@Hunter_Professional</span>
+          <span>Maç kayıtları ve sunucu videoları.</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>FURIA Clan &middot; CS 1.6</span>
+    <span>Zombie 95.173.173.155 &middot; Public 95.173.173.51</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  (function () {
+    var toast = document.getElementById('toast');
+    var timer;
+
+    function show(msg) {
+      toast.textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(timer);
+      timer = setTimeout(function () { toast.classList.remove('show'); }, 1800);
+    }
+
+    function fallbackCopy(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    function copy(text) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).catch(function () { fallbackCopy(text); });
+      } else {
+        fallbackCopy(text);
+      }
+      show('Kopyalandı');
+    }
+
+    document.addEventListener('click', function (e) {
+      var btn = e.target.closest('[data-copy], [data-copy-target]');
+      if (!btn) return;
+      var text = btn.getAttribute('data-copy');
+      if (!text) {
+        var el = document.getElementById(btn.getAttribute('data-copy-target'));
+        text = el ? el.textContent : '';
+      }
+      if (text) copy(text);
+    });
+  })();
+</script>
+</body>
+</html>
